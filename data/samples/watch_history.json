@@ -1,0 +1,10 @@
+{
+  "_id": "s901",
+  "userId": "u104",
+  "titleId": "t208",
+  "titleName": "Winter in Almaty",
+  "positionSec": 960,
+  "updatedAt": {
+    "$date": "2026-12-20T18:16:00Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_id": "t208",
+  "name": "Winter in Almaty",
+  "kind": "film",
+  "genre": "Drama",
+  "year": 2025,
+  "durationSec": 5940,
+  "stats": {
+    "count": 1,
+    "mean": 4.0
+  }
+}

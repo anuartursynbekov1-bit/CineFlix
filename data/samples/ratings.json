@@ -1,0 +1,9 @@
+{
+  "_id": "r507",
+  "userId": "u104",
+  "titleId": "t208",
+  "stars": 4,
+  "createdAt": {
+    "$date": "2026-12-20T18:20:00Z"
+  }
+}

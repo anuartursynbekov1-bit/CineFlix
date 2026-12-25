@@ -1,0 +1,14 @@
+{
+  "_id": "u104",
+  "displayName": "Amina",
+  "email": "amina@example.org",
+  "plan": {
+    "tier": "Standard",
+    "until": {
+      "$date": "2027-02-01T00:00:00Z"
+    }
+  },
+  "savedIds": [
+    "t208"
+  ]
+}
